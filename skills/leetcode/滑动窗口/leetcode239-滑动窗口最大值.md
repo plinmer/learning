@@ -1,5 +1,5 @@
 # 滑动窗口最大值
-[leetcode 滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/solutions/543426/hua-dong-chuang-kou-zui-da-zhi-by-leetco-ki6m/?envType=study-plan-v2&envId=top-100-liked)
+[leetcode 239 滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/solutions/543426/hua-dong-chuang-kou-zui-da-zhi-by-leetco-ki6m/?envType=study-plan-v2&envId=top-100-liked)
 
 ## 直觉问题：第一反应就是维护一个K长度的优先队列。
     那这里的关键问题是如何删除过期的元素。所以需要找到数据结构，既能按照大小排序，又能快速删除元素。
